@@ -1,0 +1,9 @@
+colorlist=["red","blue","purple","black"]
+colorlist.append("green")
+print(colorlist)
+color.insert(1,"pink")
+print(colorlist)
+colorlist.remove("black")
+print(colorlist)
+colorlist.pop(2)
+print(colorlist)
